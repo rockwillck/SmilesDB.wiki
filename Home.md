@@ -1,4 +1,4 @@
-# [SmilesDB](www.smilesdb.org)
+# [SmilesDB](https://www.smilesdb.org)
 A SMILES-first molecular database API
 
 ![screenshot](https://i.imgur.com/Zms4VHs.png)
