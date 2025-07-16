@@ -1,1 +1,1 @@
-SmilesDB is available at [smilesdb.org](www.smilesdb.org)
+SmilesDB is available at [smilesdb.org](www.smilesdb.org) and can be cited using DOI: [10.5281/ZENODO.15756603](https://doi.org/10.5281/ZENODO.15756603).
