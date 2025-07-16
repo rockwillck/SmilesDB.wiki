@@ -1,5 +1,6 @@
 SmilesDB contains only SMILES strings and no other data. It can be queried using `GET` endpoints.
 
+# Endpoints
 | Endpoint              | Description                                      |
 |-----------------------|--------------------------------------------------|
 | `/api/smiles/full`    | Gets the full list of SMILES strings as a JSON list. |
@@ -8,7 +9,7 @@ SmilesDB contains only SMILES strings and no other data. It can be queried using
 | `/api/smiles/long/n_`   | Returns `n_` longest SMILES strings.              |
 
 
-### Data Spec
+# Data Spec
 Each JSON will have some (but not necessarily all) of the following:
 
 | Field              | Description                             |
